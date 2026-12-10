@@ -38,7 +38,7 @@ automated-support-triage-agent/
 │   └── database/            # MySQL connection and ORM/query models
 ├── tests/
 │   └── test_triage.py       # 50+ simulated test cases for classification & routing
-├── .env.example             # Environment variable template
+├── .env                     # Environment variable template
 ├── requirements.txt         # Project dependencies
 └── README.md
 
@@ -68,7 +68,7 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
 4  Configure environment variables:
-Copy .env.example to .env and update the credentials:
+Copy .env to .env and update the credentials:
 
 DATABASE_URL=mysql+pymysql://user:password@localhost:3306/support_triage
 LLM_API_KEY=your_api_key_here
